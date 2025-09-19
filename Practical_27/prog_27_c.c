@@ -19,6 +19,6 @@ int main(int argc,char *argv[],char *env[])
 
 /*  OUTPUT :
     affan810@affan810VM:~/Practicals/Practical_27$ ./prog_27_c
-    -rwxrwxr-x 1 --*-- 15968 Aug 29 20:02 prog_27_c
+    -rwxrwxr-x 1 --*-- 15968 July 29 20:02 prog_27_c
 
 */
