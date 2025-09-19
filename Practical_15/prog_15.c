@@ -1,0 +1,49 @@
+/*	
+============================================================================
+
+	Shaikh Affan Rais Ahmed [MT2025016]
+	
+	Write a program to display the environmental variable of the user (use environ).
+============================================================================
+
+	*/
+#include<stdio.h>
+#include<stdlib.h>
+extern char **environ;
+int main()
+{
+	char **e = environ;
+	while(*e){
+		printf("%s\n", *e);
+		e++;
+	}
+	return 0;
+}
+
+/*	OUTPUT :
+	affan810@affan810VM:~/Practicals/Practical_15$ ./prog_15
+	SHELL=/bin/bash
+	SESSION_MANAGER=local/affan810VM:@/tmp/.ICE-unix/1618,unix/*:/tmp/.ICE-unix/1618
+	QT_ACCESSIBILITY=1
+	COLORTERM=truecolor
+	XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
+	SSH_AGENT_LAUNCHER=openssh
+	XDG_MENU_PREFIX=gnome-
+	GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+	GNOME_SHELL_SESSION_MODE=ubuntu
+	SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+	XMODIFIERS=@im=ibus
+	DESKTOP_SESSION=ubuntu
+	GTK_MODULES=gail:atk-bridge
+	PWD=/home/affan810VM/Practicals/Practical_15
+	LOGNAME=*
+	XDG_SESSION_DESKTOP=ubuntu
+	XDG_SESSION_TYPE=wayland
+	SYSTEMD_EXEC_PID=1647
+	XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.ADEBT2
+	HOME=/home/affan810VM
+	USERNAME=affan810VM
+	IM_CONFIG_PHASE=1
+	LANG=en_US.UTF-8
+
+*/
