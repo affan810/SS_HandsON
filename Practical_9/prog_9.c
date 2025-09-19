@@ -54,7 +54,7 @@ int main(int argv,char *argc[])
 	total size in bytes = 0
 	Block size of filesystem = 4096
 	Number of block = 0
-	Last access time = Fri Aug 30 09:46:53 2024
-	Last modified time = Fri Aug 30 09:46:53 2024
-	Last status change time = Fri Aug 30 09:46:53 2024
+	Last access time = Fri July 30 09:46:53 2025
+	Last modified time = Fri July 30 09:46:53 2025
+	Last status change time = Fri July 30 09:46:53 2025
 */
